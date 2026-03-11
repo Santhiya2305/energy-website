@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Energy Plant Geolocations</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Leaflet Map CSS -->
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+<h1>Energy Plant Geolocations</h1>
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="renewable.html">Renewable</a>
+<a href="nonrenewable.html">Non-Renewable</a>
+<a href="locations.html">Locations</a>
+
+</nav>
+
+<!-- BUTTON SECTION -->
+
+<section class="map-buttons">
+
+<button class="btn-renew" onclick="showRenewable()">
+🌱 Renewable Plants
+</button>
+
+<button class="btn-nonrenew" onclick="showNonRenewable()">
+🔥 Non-Renewable Plants
+</button>
+
+<button class="btn-all" onclick="showAll()">
+🌍 Show All Plants
+</button>
+
+</section>
+
+<!-- MAP -->
+
+<div id="map"></div>
+
+<footer>
+<p>Energy Plants Information Website</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="js/map.js"></script>
+
+</body>
+</html>
